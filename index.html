@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto Arduino con Sensor KY-039</title>
+  <style>
+    /* Colores base */
+    :root {
+      --rojo-claro: #e57373;
+      --rojo-suave: #f8b4b4;
+      --beige: #fdf5e6;
+      --texto: #4a4a4a;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--beige);
+      color: var(--texto);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header {
+      background-color: var(--rojo-claro);
+      color: white;
+      text-align: center;
+      width: 100%;
+      padding: 20px 0;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.8em;
+    }
+
+    section {
+      background-color: white;
+      border-radius: 20px;
+      padding: 20px;
+      margin-top: 20px;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: var(--rojo-claro);
+      font-size: 1.4em;
+      margin-top: 0;
+    }
+
+    p {
+      font-size: 1em;
+      margin-bottom: 15px;
+    }
+
+    .sensor-img {
+      width: 100%;
+      border-radius: 15px;
+      margin: 10px 0;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    /* Diseño adaptable para celulares */
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5em; }
+      h2 { font-size: 1.2em; }
+      p { font-size: 0.95em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Proyecto Arduino con Sensor KY-039 ❤️</h1>
+  </header>
+
+  <section>
+    <h2>¿Qué es Arduino Uno?</h2>
+    <p>
+      Arduino Uno es una pequeña placa electrónica que nos permite crear proyectos que reaccionan a lo que pasa a su alrededor. 
+      Tiene un cerebro (un microcontrolador) que puede leer información de sensores y controlar luces, motores o pantallas.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg" alt="Arduino Uno" class="sensor-img" />
+
+    <h2>¿Qué hace el sensor KY-039?</h2>
+    <p>
+      El sensor <strong>KY-039</strong> sirve para medir el pulso o ritmo cardíaco. 
+      Funciona detectando los cambios en la cantidad de luz que pasa a través del dedo, lo que varía con cada latido del corazón.
+    </p>
+    <img src="https://cdn.sparkfun.com//assets/parts/1/2/0/5/0/15950-KY-039_Heart_Rate_Sensor_Module-01.jpg" alt="Sensor KY-039" class="sensor-img" />
+
+    <h2>¿Qué hicimos en nuestro proyecto?</h2>
+    <p>
+      Conectamos el sensor KY-039 al Arduino Uno. El Arduino lee los latidos y los muestra en el monitor serial del programa.
+      Así podemos ver cómo cambia el ritmo cardíaco en tiempo real.
+    </p>
+    <p>
+      Es un proyecto ideal para aprender cómo los sensores pueden medir cosas del cuerpo humano y cómo Arduino procesa esa información.
+    </p>
+  </section>
+
+  <footer>
+    Proyecto de 2º Año – Tecnología y Electrónica © 2025
+  </footer>
+</body>
+</html>
